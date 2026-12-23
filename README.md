@@ -1,6 +1,12 @@
+<div align="center">
+
 # Hi, I'm Kong Vannak 👋
 
+![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2F81F7&center=true&vCenter=true&width=520&lines=Turning+coffee+into+questionable+code;Googling+error+messages+professionally;Currently+breaking+things+at+MyLekha)
+
 Just a guy in Siem Reap who sits in front of a screen, presses keys until the red lines go away, and hopes nothing breaks in production.
+
+</div>
 
 ---
 
@@ -13,13 +19,10 @@ Just a guy in Siem Reap who sits in front of a screen, presses keys until the re
 ---
 
 ### 🛠️ Tools I Pretend to Know
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat&logo=wordpress&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,js,nodejs,laravel,wordpress,mysql,git&theme=dark" alt="My tools" />
+</p>
 
 ---
 
@@ -29,7 +32,14 @@ Just a guy in Siem Reap who sits in front of a screen, presses keys until the re
 
 ---
 
-### 📫 Don't Reach Me (Unless It's Important)
+### 📊 My GitHub
+
+<p>
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=KongVannak1503&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KongVannak1503&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</p>
+
+---
+
+### 📫 Reach Me (Unless It's Important)
 - **GitHub:** [@KongVannak1503](https://github.com/KongVannak1503)
-- **Portfolio:** [your-website.com](https://your-website.com)
-- **Email:** your-email@example.com *(probably unread)*
