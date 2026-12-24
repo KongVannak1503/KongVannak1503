@@ -2,7 +2,7 @@
 
 # Hi, I'm Kong Vannak 👋
 
-![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2F81F7&center=true&vCenter=true&width=520&lines=Turning+coffee+into+questionable+code;Googling+error+messages+professionally;Currently+breaking+things+at+MyLekha)
+![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2F81F7&center=true&vCenter=true&width=520&lines=Turning+coffee+into+questionable+code;Googling+error+messages+professionally;Currently+breaking+things+at+Unknown)
 
 Just a guy in Siem Reap who sits in front of a screen, presses keys until the red lines go away, and hopes nothing breaks in production.
 
