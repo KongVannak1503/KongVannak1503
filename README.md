@@ -27,7 +27,7 @@ Just a guy in Siem Reap who sits in front of a screen, presses keys until the re
 ---
 
 ### 📌 Current Status
-- Currently breaking things at **MyLekha** *(until someone stops me)*.
+- Currently breaking things at **Unknown_Company** *(until someone stops me)*.
 - If my code works, don't touch it.
 
 ---
